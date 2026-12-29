@@ -1,0 +1,154 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060913"/>
+      <stop offset="50%" stop-color="#0c1222"/>
+      <stop offset="100%" stop-color="#080d1a"/>
+    </linearGradient>
+
+    <radialGradient id="glowIndigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 60) rotate(35) scale(420 240)">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1040 270) rotate(-20) scale(400 220)">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="480" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <!-- Custom TB Brand Logo Gradients -->
+    <linearGradient id="logoBg" x1="24" y1="24" x2="488" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="45%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#0C2A3E"/>
+    </linearGradient>
+    <radialGradient id="logoTopGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(110 90) rotate(45) scale(360)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="logoBottomGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(420 430) rotate(-45) scale(320)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="logoStroke" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="logoT" x1="112" y1="126" x2="270" y2="386" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="logoB" x1="230" y1="126" x2="400" y2="386" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A5B4FC"/>
+      <stop offset="50%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <clipPath id="logoSquircle">
+      <rect x="8" y="8" width="496" height="496" rx="116"/>
+    </clipPath>
+
+    <pattern id="gridPattern" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="318" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Background -->
+    <rect width="1200" height="320" fill="url(#bgGrad)"/>
+    <!-- Subtle Grid -->
+    <rect width="1200" height="320" fill="url(#gridPattern)"/>
+    <!-- Ambient Glows -->
+    <rect width="1200" height="320" fill="url(#glowIndigo)"/>
+    <rect width="1200" height="320" fill="url(#glowCyan)"/>
+
+    <!-- Decorative Right-Side Code/Architecture Accent Lines -->
+    <g opacity="0.22">
+      <rect x="870" y="96" width="268" height="128" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <circle cx="892" cy="116" r="4.5" fill="#f87171"/>
+      <circle cx="908" cy="116" r="4.5" fill="#fbbf24"/>
+      <circle cx="924" cy="116" r="4.5" fill="#34d399"/>
+      <text x="890" y="144" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12" fill="#818cf8">const</text>
+      <text x="932" y="144" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12" fill="#e2e8f0">engineer = {</text>
+      <text x="904" y="164" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12" fill="#94a3b8">focus:</text>
+      <text x="954" y="164" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12" fill="#38bdf8">"Multiplatform"</text>
+      <text x="904" y="184" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12" fill="#94a3b8">craft:</text>
+      <text x="954" y="184" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12" fill="#34d399">"Clean UI &amp; Arch"</text>
+      <text x="904" y="204" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12" fill="#94a3b8">org:</text>
+      <text x="954" y="204" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12" fill="#c084fc">"NIHAR TECH"</text>
+      <text x="890" y="218" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12" fill="#e2e8f0">};</text>
+    </g>
+
+    <!-- Status Pill -->
+    <g transform="translate(56, 40)">
+      <rect width="298" height="30" rx="15" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b" stroke-width="1"/>
+      <circle cx="18" cy="15" r="4.5" fill="#10b981"/>
+      <circle cx="18" cy="15" r="8" fill="#10b981" fill-opacity="0.22"/>
+      <text x="34" y="19" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.08em" fill="#cbd5e1">AVAILABLE FOR PROJECTS  •  DHAKA, BD</text>
+    </g>
+
+    <!-- Custom Bespoke Geometric TB Brand Logo (56x56) -->
+    <g transform="translate(1088, 30) scale(0.109375)">
+      <g clip-path="url(#logoSquircle)">
+        <rect x="8" y="8" width="496" height="496" fill="url(#logoBg)"/>
+        <rect x="8" y="8" width="496" height="496" fill="url(#logoTopGlow)"/>
+        <rect x="8" y="8" width="496" height="496" fill="url(#logoBottomGlow)"/>
+        <circle cx="256" cy="256" r="196" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="3"/>
+      </g>
+      <rect x="8" y="8" width="496" height="496" rx="116" stroke="url(#logoStroke)" stroke-width="8"/>
+      <path d="M112 132C112 125.373 117.373 120 124 120H292C298.627 120 304 125.373 304 132V156C304 162.627 298.627 168 292 168H236V380C236 386.627 230.627 392 224 392H192C185.373 392 180 386.627 180 380V168H124C117.373 168 112 162.627 112 156V132Z" fill="url(#logoT)"/>
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M260 192C260 185.373 265.373 180 272 180H328C365.555 180 394 203.878 394 236C394 256.8 381.8 273.5 362.5 282.5C386.2 291.2 402 311.5 402 336C402 371.346 371.555 392 332 392H272C265.373 392 260 386.627 260 380V192ZM306 220V262H328C342.359 262 350 253.6 350 241C350 228.4 342.359 220 328 220H306ZM306 302V352H332C348.569 352 358 342.2 358 327C358 311.8 348.569 302 332 302H306Z" fill="url(#logoB)"/>
+      <rect x="330" y="120" width="48" height="48" rx="14" fill="#38BDF8"/>
+    </g>
+
+    <!-- Main Name -->
+    <text x="56" y="138" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="54" font-weight="800" letter-spacing="-0.03em" fill="#f8fafc">
+      Tanym <tspan fill="url(#nameGrad)">Barakah.</tspan>
+    </text>
+
+    <!-- Role & Tagline -->
+    <text x="56" y="176" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="600" fill="#e2e8f0">
+      Software Engineer &amp; Multiplatform App Developer
+    </text>
+    <text x="56" y="205" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="400" fill="#94a3b8">
+      Crafting Scalable Multiplatform Software, Native Apps &amp; Modern Digital Solutions  •  NIHAR TECHNOLOGIES
+    </text>
+
+    <!-- Tech Domain Pills -->
+    <g transform="translate(56, 236)">
+      <rect x="0" y="0" width="138" height="34" rx="10" fill="#1e1b4b" fill-opacity="0.7" stroke="#6366f1" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="69" y="21.5" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#c7d2fe">Android Native</text>
+
+      <rect x="150" y="0" width="218" height="34" rx="10" fill="#0c2a3e" fill-opacity="0.7" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1"/>
+      <text x="259" y="21.5" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#bae6fd">Desktop (KMP • Electron • .NET)</text>
+
+      <rect x="380" y="0" width="122" height="34" rx="10" fill="#062e26" fill-opacity="0.7" stroke="#10b981" stroke-opacity="0.38" stroke-width="1"/>
+      <text x="441" y="21.5" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#a7f3d0">MERN Stack</text>
+
+      <rect x="514" y="0" width="132" height="34" rx="10" fill="#2e1065" fill-opacity="0.65" stroke="#a855f7" stroke-opacity="0.38" stroke-width="1"/>
+      <text x="580" y="21.5" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#e9d5ff">UI/UX Design</text>
+
+      <rect x="658" y="0" width="126" height="34" rx="10" fill="#1e293b" fill-opacity="0.75" stroke="#64748b" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="721" y="21.5" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#e2e8f0">WordPress</text>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="1198" height="318" rx="20" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>

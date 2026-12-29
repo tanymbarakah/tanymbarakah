@@ -12,7 +12,7 @@
 
 <div align="center">
   <a href="https://tanymbarakah.github.io/">
-    <img src="./assets/hero-banner-v2.svg" alt="Tanym Barakah — Software Engineer & Multiplatform App Developer" width="100%" />
+    <img src="./assets/hero-banner-v3.svg" alt="Tanym Barakah — Software Engineer & Multiplatform App Developer" width="100%" />
   </a>
 </div>
 
