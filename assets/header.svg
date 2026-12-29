@@ -1,85 +1,125 @@
-<svg width="1200" height="272" viewBox="0 0 1200 272" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <!-- Flat Architectural Canvas -->
-  <rect x="0.5" y="0.5" width="1199" height="271" rx="6" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+<svg width="1200" height="308" viewBox="0 0 1200 308" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="308" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060913"/>
+      <stop offset="52%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#080D1A"/>
+    </linearGradient>
 
-  <!-- Top Flat Hairline Accent Bar (3px crisp flat segments) -->
-  <rect x="1" y="1" width="220" height="3" fill="#6366F1"/>
-  <rect x="221" y="1" width="110" height="3" fill="#38BDF8"/>
-  <rect x="331" y="1" width="868" height="3" fill="#161B22"/>
+    <radialGradient id="glowIndigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 40) rotate(28) scale(460 220)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
 
-  <!-- Subtle Flat Vertical Grid Guide Lines -->
-  <line x1="820" y1="4" x2="820" y2="271" stroke="#21262D" stroke-width="1"/>
-  <line x1="1" y1="196" x2="1199" y2="196" stroke="#21262D" stroke-width="1"/>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1060 270) rotate(-18) scale(420 210)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
 
-  <!-- Left Main Identity Block -->
-  <!-- Top Eyebrow Status (Flat, no glow) -->
-  <rect x="44" y="34" width="8" height="8" rx="1" fill="#10B981"/>
-  <text x="62" y="42" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="0.1em" fill="#8B949E">
-    AVAILABLE FOR PROJECTS  //  DHAKA, BANGLADESH
-  </text>
+    <linearGradient id="nameGrad" x1="210" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="55%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
 
-  <!-- Name (Flat crisp editorial typography) -->
-  <text x="44" y="106" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="48" font-weight="800" letter-spacing="-0.03em" fill="#F0F6FC">
-    Tanym Barakah<tspan fill="#6366F1">.</tspan>
-  </text>
+    <linearGradient id="badgeGrad" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
 
-  <!-- Role & Organization -->
-  <text x="44" y="140" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="500" fill="#C9D1D9">
-    Software Engineer &amp; Multiplatform App Developer
-  </text>
-  <text x="44" y="167" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" fill="#8B949E">
-    Engineering resilient Android, Desktop &amp; Full-Stack systems  ·  NIHAR TECHNOLOGIES
-  </text>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="308" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.42"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.40"/>
+    </linearGradient>
 
-  <!-- Right Flat Structured Spec Sheet (Swiss Editorial Metadata) -->
-  <g transform="translate(852, 34)">
-    <!-- Monogram & Version Tag -->
-    <rect x="0" y="0" width="36" height="36" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-    <text x="18" y="23" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="14" font-weight="800" fill="#F0F6FC">TB</text>
-    <text x="48" y="15" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="600" fill="#F0F6FC">@tanymbarakah</text>
-    <text x="48" y="31" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#8B949E">tanymbarakah.github.io</text>
+    <pattern id="gridPattern" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94A3B8" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
 
-    <!-- Key-Value Spec Rows -->
-    <line x1="0" y1="54" x2="304" y2="54" stroke="#21262D" stroke-width="1"/>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="306" rx="18"/>
+    </clipPath>
+  </defs>
 
-    <text x="0" y="78" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" fill="#6E7681">PRIMARY</text>
-    <text x="96" y="78" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#C9D1D9">Kotlin · Compose · MERN</text>
+  <g clip-path="url(#cardClip)">
+    <!-- Deep Obsidian Canvas -->
+    <rect width="1200" height="308" fill="url(#bgGrad)"/>
+    <!-- Subtle Architectural Grid -->
+    <rect width="1200" height="308" fill="url(#gridPattern)"/>
+    <!-- Soft Luxury Ambient Aura -->
+    <rect width="1200" height="308" fill="url(#glowIndigo)"/>
+    <rect width="1200" height="308" fill="url(#glowCyan)"/>
 
-    <text x="0" y="102" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" fill="#6E7681">DESKTOP</text>
-    <text x="96" y="102" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#C9D1D9">KMP · Electron · C#/.NET</text>
+    <!-- Refined Right-Side Minimal Architectural Rings + Glass Card -->
+    <g opacity="0.16">
+      <circle cx="1030" cy="154" r="142" stroke="#6366F1" stroke-width="1"/>
+      <circle cx="1030" cy="154" r="98" stroke="#38BDF8" stroke-width="1" stroke-dasharray="4 6"/>
+    </g>
 
-    <text x="0" y="126" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" fill="#6E7681">CRAFT</text>
-    <text x="96" y="126" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#C9D1D9">UI/UX · WordPress · Systems</text>
+    <g transform="translate(868, 92)">
+      <rect width="276" height="126" rx="14" fill="#0F172A" fill-opacity="0.72" stroke="#334155" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="20" cy="20" r="4" fill="#475569"/>
+      <circle cx="34" cy="20" r="4" fill="#475569"/>
+      <circle cx="48" cy="20" r="4" fill="#475569"/>
+      <line x1="1" y1="36" x2="275" y2="36" stroke="#1E293B" stroke-width="1"/>
 
-    <text x="0" y="150" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" fill="#6E7681">BEYOND</text>
-    <text x="96" y="150" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#8B949E">Writing · Photography</text>
+      <text x="20" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#818CF8">focus</text>
+      <text x="80" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#E2E8F0">Multiplatform Systems</text>
+
+      <text x="20" y="83" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#38BDF8">craft</text>
+      <text x="80" y="83" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#CBD5E1">Clean Arch &amp; UI/UX</text>
+
+      <text x="20" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#34D399">org</text>
+      <text x="80" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#CBD5E1">NIHAR TECHNOLOGIES</text>
+    </g>
+
+    <!-- Status Pill -->
+    <g transform="translate(54, 38)">
+      <rect width="292" height="28" rx="14" fill="#0F172A" fill-opacity="0.88" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="17" cy="14" r="4" fill="#10B981"/>
+      <circle cx="17" cy="14" r="7.5" fill="#10B981" fill-opacity="0.2"/>
+      <text x="33" y="18" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.08em" fill="#CBD5E1">AVAILABLE FOR PROJECTS  ·  DHAKA, BD</text>
+    </g>
+
+    <!-- Brand Monogram (matches portfolio favicon) -->
+    <g transform="translate(1096, 32)">
+      <rect width="48" height="48" rx="12" fill="url(#badgeGrad)"/>
+      <text x="24" y="31" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">TB</text>
+    </g>
+
+    <!-- Main Name -->
+    <text x="54" y="132" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.025em" fill="#F8FAFC">
+      Tanym <tspan fill="url(#nameGrad)">Barakah.</tspan>
+    </text>
+
+    <!-- Role & Tagline -->
+    <text x="54" y="168" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="600" fill="#E2E8F0">
+      Software Engineer &amp; Multiplatform App Developer
+    </text>
+    <text x="54" y="196" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#94A3B8">
+      Engineering resilient Android, Desktop &amp; Full-Stack systems  ·  NIHAR TECHNOLOGIES
+    </text>
+
+    <!-- Refined Domain Pills -->
+    <g transform="translate(54, 228)">
+      <rect x="0" y="0" width="132" height="32" rx="8" fill="#1E1B4B" fill-opacity="0.62" stroke="#6366F1" stroke-opacity="0.38" stroke-width="1"/>
+      <text x="66" y="20" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#C7D2FE">Android Native</text>
+
+      <rect x="144" y="0" width="170" height="32" rx="8" fill="#0C2A3E" fill-opacity="0.62" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="229" y="20" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#BAE6FD">Multiplatform Desktop</text>
+
+      <rect x="326" y="0" width="116" height="32" rx="8" fill="#062E26" fill-opacity="0.62" stroke="#10B981" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="384" y="20" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#A7F3D0">MERN Stack</text>
+
+      <rect x="454" y="0" width="122" height="32" rx="8" fill="#2E1065" fill-opacity="0.58" stroke="#A855F7" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="515" y="20" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#E9D5FF">UI/UX Design</text>
+
+      <rect x="588" y="0" width="116" height="32" rx="8" fill="#1E293B" fill-opacity="0.72" stroke="#64748B" stroke-opacity="0.40" stroke-width="1"/>
+      <text x="646" y="20" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">WordPress</text>
+    </g>
   </g>
 
-  <!-- Bottom Flat Strip: Disciplines (Sharp flat blocks, zero gradients) -->
-  <g transform="translate(44, 217)">
-    <rect x="0" y="0" width="128" height="32" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-    <rect x="0" y="0" width="3" height="32" rx="1" fill="#6366F1"/>
-    <text x="66" y="20" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="12" font-weight="600" fill="#E6EDF3">Android Native</text>
-
-    <rect x="140" y="0" width="166" height="32" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-    <rect x="140" y="0" width="3" height="32" rx="1" fill="#38BDF8"/>
-    <text x="225" y="20" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="12" font-weight="600" fill="#E6EDF3">Desktop Software</text>
-
-    <rect x="318" y="0" width="124" height="32" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-    <rect x="318" y="0" width="3" height="32" rx="1" fill="#10B981"/>
-    <text x="382" y="20" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="12" font-weight="600" fill="#E6EDF3">MERN Stack</text>
-
-    <rect x="454" y="0" width="134" height="32" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-    <rect x="454" y="0" width="3" height="32" rx="1" fill="#A855F7"/>
-    <text x="523" y="20" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="12" font-weight="600" fill="#E6EDF3">UI/UX Systems</text>
-
-    <rect x="600" y="0" width="144" height="32" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-    <rect x="600" y="0" width="3" height="32" rx="1" fill="#8B949E"/>
-    <text x="674" y="20" text-anchor="middle" font-family="'Inter', -apple-system, sans-serif" font-size="12" font-weight="600" fill="#E6EDF3">WordPress CMS</text>
-  </g>
-
-  <!-- Bottom Right Flat Status Text -->
-  <text x="852" y="238" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#6E7681">
-    ARCHITECTURAL INTEGRITY  ·  VISUAL HARMONY
-  </text>
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="1198" height="306" rx="18" stroke="url(#borderGrad)" stroke-width="1.25"/>
 </svg>

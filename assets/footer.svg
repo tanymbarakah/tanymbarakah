@@ -1,15 +1,25 @@
-<svg width="1200" height="64" viewBox="0 0 1200 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <!-- Pure Flat Architectural Footer Strip -->
-  <rect x="0.5" y="0.5" width="1199" height="63" rx="6" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
-  <rect x="1" y="61" width="220" height="2" fill="#6366F1"/>
-  <rect x="221" y="61" width="110" height="2" fill="#38BDF8"/>
+<svg width="1200" height="76" viewBox="0 0 1200 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footerBg" x1="0" y1="0" x2="1200" y2="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060913"/>
+      <stop offset="50%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#080D1A"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#6366F1" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
 
-  <text x="44" y="36" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#C9D1D9">
-    Tanym Barakah
-    <tspan fill="#6E7681">  —  Transforming complex engineering challenges into fluid, production-ready digital realities.</tspan>
+  <rect x="1" y="1" width="1198" height="74" rx="14" fill="url(#footerBg)" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="160" y="1.5" width="880" height="2" rx="1" fill="url(#accentLine)"/>
+
+  <text x="600" y="34" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#E2E8F0">
+    Transforming complex engineering challenges into fluid, production-ready digital realities.
   </text>
-
-  <text x="1156" y="36" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#8B949E">
-    NIHAR TECHNOLOGIES  ·  v3.0
+  <text x="600" y="55" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748B">
+    Tanym Barakah  ·  NIHAR TECHNOLOGIES  ·  tanymbarakah.github.io
   </text>
 </svg>
