@@ -12,7 +12,7 @@
 
 <div align="center">
   <a href="https://tanymbarakah.github.io/">
-    <img src="./assets/header.svg" alt="Tanym Barakah — Software Engineer & Multiplatform App Developer" width="100%" />
+    <img src="./assets/hero-banner-v2.svg" alt="Tanym Barakah — Software Engineer & Multiplatform App Developer" width="100%" />
   </a>
 </div>
 
@@ -117,6 +117,6 @@ Driven by architectural integrity, thoughtful UI/UX principles, and relentless p
 
 <div align="center">
   <a href="https://tanymbarakah.github.io/#contact">
-    <img src="./assets/footer.svg" alt="Tanym Barakah — NIHAR TECHNOLOGIES" width="100%" />
+    <img src="./assets/footer-banner-v2.svg" alt="Tanym Barakah — NIHAR TECHNOLOGIES" width="100%" />
   </a>
 </div>
